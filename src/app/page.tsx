@@ -1,8 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { ArrowUpRight, Check, Copy, Download, ExternalLink, Layers, Mail, Server, ShieldCheck, Terminal } from "lucide-react";
-
+import { ArrowUpRight, Check, Code2, Copy, Download, ExternalLink, Laptop, Layers, Mail, Server, ShieldCheck, Terminal } from "lucide-react";
 const PROJECTS = [
   {
     id: "daytona-tec",
